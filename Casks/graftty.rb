@@ -3,8 +3,8 @@
 # publish. See docs/release/README.md for the bootstrap procedure.
 
 cask "graftty" do
-  version "0.9.1"
-  sha256 "06673acfbbaf84efe2b310f3a1ad7d5d225085ad1ec95fd86ebac7468ff62ae0"
+  version "0.9.2"
+  sha256 "638d5807040b8af8ab872652c1d138b0238487356be3eca892a636c8a10919d7"
 
   url "https://github.com/btucker/graftty/releases/download/v#{version}/Graftty-#{version}.zip"
   name "Graftty"
