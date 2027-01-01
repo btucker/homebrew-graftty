@@ -11,6 +11,7 @@ cask "graftty" do
   desc "Worktree-aware terminal multiplexer"
   homepage "https://github.com/btucker/graftty"
 
+  auto_updates true
   depends_on macos: ">= :sonoma"
 
   app "Graftty.app"
